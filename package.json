@@ -1,0 +1,13 @@
+{
+  "name": "ledgerline",
+  "version": "0.2.0",
+  "description": "Small ERP core: chart of accounts, double-entry ledger, branches and warehouses, Tillpoint sync, Arabic RTL screens.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test --no-warnings test/*.test.js"
+  },
+  "dependencies": { "@libsql/client": "^0.18.0" },
+  "license": "MIT"
+}
